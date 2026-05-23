@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #1e1e2f, #2b5876);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+
+.main-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+
+.second-container{
+    width: 420px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+
+.Todo-heading{
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Input Area */
+
+.input-area{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#input-box{
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+#input-box:focus{
+    border-color: #2b5876;
+    box-shadow: 0 0 10px rgba(43,88,118,0.3);
+}
+
+/* Add Button */
+
+.add-button{
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+    color: white;
+    border: none;
+    padding: 0 22px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.add-button:hover{
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Todo List */
+
+.list-container{
+    margin-top: 20px;
+}
+
+/* Single Todo Item */
+
+.todo-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #f5f7fa;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Left Side */
+
+.left-side{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.left-side span{
+    font-size: 17px;
+    color: #333;
+}
+
+/* Right Side */
+
+.right-side{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Buttons */
+
+.right-side button{
+    border: none;
+    background: #f1b5b6;
+    color: white;
+
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.right-side button:hover{
+    background: #e63946;
+    transform: scale(1.05);
+}
+
+/* Checkbox */
+
+input[type="checkbox"]{
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
